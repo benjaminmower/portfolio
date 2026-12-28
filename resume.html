@@ -1,241 +1,109 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Resume | &ldquo;Bronco&rdquo; Benjamin Mower</title>
-<meta name="description" content="Resume of &ldquo;Bronco&rdquo; Benjamin Mower: creative production operations, studio and post workflows, technical production, and delivery leadership.">
-<meta name="robots" content="noindex">
-<style>
-  :root { --bg:#060810; --ink:#f7f7f7; --muted:#628395; --rule:rgba(255,255,255,.08); --card:rgba(255,255,255,.02); --berry:#d82e7e; --accent:#40c9a2; --highlight:#e0e03e; }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body { margin:0; background: radial-gradient(circle at 50% 15%, #1a1c2c 0%, var(--bg) 80%); color: var(--ink); font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.5; -webkit-font-smoothing: antialiased; }
-  .wrap { max-width: 820px; margin: 0 auto; padding: 56px 28px 80px; }
-  .topbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 40px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
-  .topbar a { color: inherit; text-decoration: none; }
-  .topbar a:hover, .topbar a:focus-visible { color: var(--ink); }
-  .topbar .sep { margin: 0 .7em; color: #4a4a54; }
-  button.print { font: inherit; font-size: 13px; letter-spacing: .06em; text-transform: none; font-weight: 600; color: #09090b; background: var(--ink); border: 0; border-radius: 999px; padding: 9px 18px; cursor: pointer; }
-  button.print:hover, button.print:focus-visible { background: #fff; }
-  h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.05; letter-spacing: -.03em; font-weight: 600; margin: 0 0 12px; }
-  .contact { color: var(--muted); font-size: 15px; margin: 0 0 36px; }
-  .contact a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--muted); }
-  h2 { font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin: 40px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
-  .role { margin: 0 0 22px; break-inside: avoid; }
-  .role h3 { font-size: 17px; font-weight: 600; margin: 0 0 4px; letter-spacing: -.005em; }
-  .role h3 .when { font-weight: 400; color: var(--muted); }
-  .role h3 .what { font-weight: 400; color: #cfcfd4; }
-  ul { margin: 6px 0 0; padding-left: 20px; }
-  li { margin: 0 0 6px; font-size: 15.5px; color: #dcdce0; }
-  p.body { font-size: 15.5px; color: #dcdce0; margin: 0 0 10px; }
-  .skillgroup { margin: 0 0 18px; break-inside: avoid; }
-  .skillgroup h3 { font-size: 15px; font-weight: 600; margin: 0 0 4px; }
-  .skillgroup ul { columns: 2; column-gap: 32px; }
-  .skillgroup li { break-inside: avoid; margin-bottom: 3px; }
-  @media (max-width: 560px) { .skillgroup ul { columns: 1; } }
-  @media print {
-    @page { margin: .55in; }
-    html, body { background: #fff; color: #000; }
-    .wrap { max-width: none; padding: 0; }
-    .noprint { display: none !important; }
-    h1 { font-size: 26pt; color: #000; margin-bottom: 4pt; }
-    .contact, .contact a { color: #000; border: 0; font-size: 9.5pt; }
-    h2 { color: #000; border-color: #000; margin: 14pt 0 6pt; font-size: 9.5pt; }
-    .role { margin-bottom: 8pt; }
-    .role h3 { font-size: 10.5pt; color: #000; }
-    .role h3 .when, .role h3 .what { color: #000; }
-    li, p.body { font-size: 9.5pt; color: #000; line-height: 1.35; margin-bottom: 2pt; }
-    ul { margin-top: 2pt; }
-    .skillgroup { margin-bottom: 6pt; }
-    .skillgroup h3 { font-size: 9.5pt; color: #000; }
-    .skillgroup ul { columns: 3; column-gap: 18pt; }
-    a { color: #000; text-decoration: none; }
-  }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>“Bronco” Benjamin Mower | Creative Production &amp; Operations Résumé</title>
+  <meta name="description" content="Benjamin Mower’s experience in creative production, project management and post-production, including Paramount+, commercial campaigns and Alyce’s Art Studio.">
+  <link rel="canonical" href="https://benjaminmower.github.io/portfolio/resume.html">
+  <link rel="stylesheet" href="resume.css">
 </head>
 <body>
-<div class="wrap">
-  <div class="topbar noprint">
-    <span><a href="./">Portfolio</a><span class="sep">|</span><a href="https://github.com/benjaminmower">Profile</a><span class="sep">|</span>Resume</span>
-    <button type="button" class="print" id="printBtn">Print / Save as PDF</button>
-  </div>
+  <nav class="toolbar" aria-label="Résumé options">
+    <a href="index.html"><span aria-hidden="true">← </span>Portfolio</a>
+    <button type="button" onclick="window.print()">Print</button>
+    <a class="download" href="Benjamin-Mower-Resume.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
+  </nav>
 
-  <header>
-    <h1>&ldquo;Bronco&rdquo; Benjamin Mower</h1>
-    <p class="contact">Santa Monica, CA &nbsp;|&nbsp; <a href="mailto:benjaminmower@gmail.com">benjaminmower@gmail.com</a> &nbsp;|&nbsp; <a href="https://benjaminmower.github.io/portfolio/">benjaminmower.github.io/portfolio</a> &nbsp;|&nbsp; <a href="https://github.com/benjaminmower">github.com/benjaminmower</a></p>
-  </header>
+  <main>
+    <div class="sheet">
+      <header>
+        <h1>“Bronco” Benjamin Mower</h1>
+        <p class="tagline">Creative Production Operations · Project Management &amp; Post-Production</p>
+        <p class="contact">Santa Monica, CA <span>|</span> <a href="mailto:benjaminmower@gmail.com">benjaminmower@gmail.com</a></p>
+        <p class="contact"><a href="https://benjaminmower.github.io/portfolio/">benjaminmower.github.io/portfolio</a> <span>|</span> <a href="https://www.linkedin.com/in/benjaminmower">linkedin.com/in/benjaminmower</a> <span>|</span> <a href="https://github.com/benjaminmower">github.com/benjaminmower</a></p>
+      </header>
 
-  <section>
-    <h2>Summary</h2>
-    <p class="body">Creative production operations leader with 14 years of experience coordinating people, schedules, vendors, budgets, technical workflows, and media delivery.</p>
-    <p class="body">At Paramount+, ran daily operations across coordinators, production assistants, camera teams, and contractors for 200 productions on two Burbank stages. Built the department&rsquo;s Airtable operating reference and led the rollout of Silverstack Lab, reducing daily media processing from six hours to 30&ndash;45 minutes.</p>
-    <p class="body">Combines studio operations, camera-to-post expertise, full-scope producer/director ownership, client communication, and practical process improvement.</p>
-  </section>
+      <h2>Summary</h2>
+      <p>Creative production leader with 14 years in film, television and commercial production. Managed more than five projects at a time at Paramount+ and planned staffing for 200 productions across two stages. Built the department’s Airtable system and led a workflow redesign that tripled throughput without adding staff.</p>
 
-  <section>
-    <h2>Creative production operations and post</h2>
-    <div class="role">
-      <h3>Digital Image Technician (DIT) <span class="when">&middot; 2013 &ndash; 2026</span> <span class="what">| Netflix, Amazon, Warner Bros. Discovery, commercial campaigns</span></h3>
+      <h2>Production experience</h2>
+      <h3>Paramount+ <span>Burbank, CA &nbsp;| &nbsp;2022–2024</span></h3>
+      <p class="role">Technical Producer, Creative Content</p>
       <ul>
-        <li>Technical authority on set for productions and campaigns including Netflix Tudum, Tommy Hilfiger, DKNY featuring Hailey Bieber, Amazon Essentials, NARS (2025 and 2026), and Riot Games RiotNow.</li>
-        <li>Designed the data workflow from pre-production through production to post and VFX.</li>
-        <li>Kept chain of custody and audit-ready logging for footage that cannot be reshot.</li>
-        <li>Ran the equivalent of a steering committee on every production: translated constraints into executive decisions for directors, producers, and clients in seconds while giving IT and post specific direction.</li>
-        <li>Tools: Silverstack Lab, Premiere Pro, Frame.io, DaVinci Resolve, Canva.</li>
+        <li>Coordinated creative, marketing and post-production teams on a $3 million annual portfolio of promotional videos, photography, key art and international broadcasts. Credits include <em>The Ready Room</em> and <em>Halo The Series: Declassified</em>.</li>
+        <li>Managed three shoots across two floors in one day. Two episodes of <em>The Ready Room</em> and a separate Star Trek video for YouTube each had distinct budgets, constraints and deliverables.</li>
+        <li>Built and administered the department’s Airtable project board. Created custom views and automations to track stage requests, schedules, crew assignments, dependencies and payroll.</li>
+        <li>Compared staffing needs against bookings to flag scheduling conflicts. Reassigned crew and booked freelancers by specialty and availability.</li>
+        <li>Built personnel budgets, set rates by market and onboarded 60+ subcontractors across multiple states.</li>
+        <li>Evaluated change requests against scope, deadlines and budget. Maintained a risk register and briefed leadership on decisions affecting delivery.</li>
+        <li>Traced missing and duplicate footage to handoffs between three tools. Consolidated processing in Silverstack Lab, cutting daily processing time from six hours to 30–45 minutes.</li>
+        <li>Automated updates from Silverstack Lab to Airtable. Wrote the department’s playbooks and led workshops until the team could run the workflow independently.</li>
       </ul>
-    </div>
-    <div class="role">
-      <h3>Paramount+ <span class="when">&middot; 2022 &ndash; 2024</span> <span class="what">| Technical Producer, Creative Content</span></h3>
-      <ul>
-        <li>Ran operations for promotional video, photography, key art, and international live-to-tape broadcasts across two Burbank stages, supporting 200 productions, tens of thousands of assets, and a $3M annual portfolio.</li>
-        <li>Audited before proposing. Found assets losing chain of custody at handoffs across three tools with missing triggers, built the business case around the failure mode, and got leadership approval.</li>
-        <li>Consolidated three production tools into Silverstack Lab, reducing daily processing from 6 hours to 30&ndash;45 minutes.</li>
-        <li>Built and personally operated the Airtable database that received triggered updates from the Silverstack Lab workflow. Designed its base architecture, dependency logic, automations, and reporting views as the department-wide reference for personnel, schedules, payroll, and production reporting.</li>
-        <li>Across the production workflow, error margin dropped to effectively zero and throughput tripled, with no added headcount. Scope: tens of thousands of assets a year, 60+ subcontractors, 200 productions on two Burbank stages, a $3M portfolio.</li>
-        <li>Served as the daily operational authority for coordinators, production assistants, camera teams, and contractors. Built personnel budgets, determined staffing and production services, and onboarded 60+ subcontractors through Entertainment Partners.</li>
-        <li>Wrote the playbooks the department standardized on and ran fundamentals workshops until the team operated the system independently.</li>
-      </ul>
-    </div>
-    <div class="role">
-      <h3>Making Sense podcast (Sam Harris) <span class="when">&middot; 2024 &ndash; 2025</span> <span class="what">| Production and Post Operations</span></h3>
-      <ul>
-        <li>Studio operations and live production, post-production asset management, and guest coordination while scaling the show from audio to video.</li>
-        <li>Tools: ClickUp, Riverside.fm, Frame.io.</li>
-      </ul>
-    </div>
-  </section>
 
-  <section>
-    <h2>Directing, producing and original formats</h2>
-    <ul>
-      <li>Director and executive producer on I Hope My Ex Doesn&rsquo;t See This (2020) and Dark White (2020), with 1.5M+ combined YouTube views. Credits at <a href="https://www.imdb.com/name/nm6156422/">imdb.com/name/nm6156422</a>.</li>
-      <li>Writer and creator credits on For Art&rsquo;s Sake and Prize or Punishment. Shot format demos for the game shows 100 for 100 (with Morgan Jay) and The College Try (with Brent Pella), and an art tutorial with Alyce Marie.</li>
-      <li>Pitched original formats to development executives, major production companies, and top agencies, and built the decks and keynotes.</li>
-    </ul>
-  </section>
+      <h3>Film and Commercial Production <span>Freelance projects since 2013</span></h3>
+      <p class="role">Digital Image Technician (DIT)</p>
+      <ul>
+        <li>Led camera-to-post workflows for beauty and fashion campaigns including NARS (2025 and 2026), DKNY featuring Hailey Bieber, Tommy Hilfiger and Amazon Essentials.</li>
+        <li>Managed media on thousands of shoots for Netflix, Amazon, Warner Bros. Discovery and commercial clients. Selected credits include Netflix Tudum and Riot Games RiotNow.</li>
+        <li>Worked with directors, camera crews and editors to set color and delivery specifications. Verified footage and metadata before handing assets to post-production and visual effects teams.</li>
+      </ul>
 
-  <section>
-    <h2>Supporting creative technology</h2>
-    <div class="role">
-      <h3>Flypost <span class="when">&middot; 2022 &ndash; 2026</span> <span class="what">| Founder and Product Lead</span></h3>
+      <h3>Making Sense with Sam Harris <span>Los Angeles, CA &nbsp;| &nbsp;2024–2025</span></h3>
+      <p class="role">Production and Post Operations</p>
       <ul>
-        <li>Told a team of engineers would need six months to reach MVP, built it alone in three using Claude Code. Took the Compass Los Angeles engagement from first pitch through technical discovery, go-live, and executive and agent training.</li>
-        <li>Built six GPT agents for three brokerages and deployed and trained with one: staff agents edit, customer agents read only, with verified data stated as fact and model knowledge carrying a disclosure marker. Published OpenAPI and a versioned MCP manifest.</li>
-        <li>Ingestion agent on Claude Sonnet with three stop conditions and a decision log kept separate from the proof log. Killed the per-brokerage roadmap when Redfin and Compass AI shipped network-wide, then shut the product down when the pivot died on user incentives.</li>
+        <li>Tracked deliverables, deadlines and creative feedback in ClickUp as the podcast expanded into video.</li>
+        <li>Coordinated guests, studio operations and live production. Managed post-production assets and editorial handoffs using Riverside.fm and Frame.io.</li>
       </ul>
     </div>
-    <div class="role">
-      <h3>HireNear, Sendiment, Table Read <span class="when">&middot; 2025 &ndash; 2026</span></h3>
-      <ul>
-        <li>HireNear: an agent that finds and scores local hiring signals while the person decides, with prompt-injection defense, per-provider budgets, and a non-LLM fallback. Sendiment: a deployed remote MCP server on Cloudflare Workers, listed in the official MCP Registry.</li>
-        <li>Table Read: screenplay read-aloud tool with automatic per-character voice casting, a local neural text-to-speech server (Kokoro) that falls back to browser voices, and an offline audiobook CLI.</li>
-        <li>Claude Code and Codex in the terminal daily. Superintend: a Python agent running live on a production Google Sheets construction tracker.</li>
-      </ul>
-    </div>
-  </section>
 
-  <section>
-    <h2>Construction program management</h2>
-    <div class="role">
-      <h3>Elcano Construction, Palisades Fire Reconstruction <span class="when">&middot; 2025 &ndash; Present</span> <span class="what">| Professional Services Program Manager</span></h3>
+    <div class="sheet">
+      <h2>Directing and producing</h2>
+      <h3>Independent Productions <span>Credited as <a href="https://www.imdb.com/name/nm6156422/">Ben Shea on IMDb</a></span></h3>
+      <p class="role">Executive Producer and Director</p>
       <ul>
-        <li>Run delivery on two simultaneous multi-million dollar rebuilds. Coordinate trades, architects, engineers, LADBS inspectors, insurers, and homeowners, none of whom report to me.</li>
-        <li>Change control: every requested change is priced against schedule before approval, so homeowners decide with the real cost in front of them.</li>
-        <li>Plan review before procurement: read the plans against the window order before it was placed and caught three clerestory windows missing from the schedule. Avoided seven weeks of lead time and $18,000.</li>
-        <li>Inspector and permit coordination with LADBS, and sequencing of trades so inspections land when the work is ready.</li>
-        <li>Stakeholder translation: keep homeowners, architects, engineers, and inspectors working from the same picture of scope, schedule, and risk.</li>
+        <li>Directed and executive produced <em>I Hope My Ex Doesn’t See This</em> and <em>Dark White</em>, which have more than 1.5 million combined YouTube views.</li>
+        <li>Built budgets and schedules, hired crews and managed creative reviews through final delivery.</li>
+        <li>Developed original formats and produced demos with Morgan Jay and Brent Pella. Presented pitch decks to agencies, production companies and development executives.</li>
       </ul>
-    </div>
-  </section>
 
-  <section>
-    <h2>Client-facing delivery</h2>
-    <div class="role">
-      <h3>Alyce&rsquo;s Art Studio <span class="when">&middot; 2017 &ndash; Present</span> <span class="what">| Web platform and class management system (client relationship)</span></h3>
+      <h2>Project management and technology</h2>
+      <h3>Elcano Construction <span>Los Angeles, CA &nbsp;| &nbsp;2025–Present</span></h3>
+      <p class="role">Senior Project Manager</p>
       <ul>
-        <li>Moved the studio to Webflow in 2017, built a COVID e-commerce storefront on a compressed timeline, and have run the web presence for eight-plus years. Built a class management platform in beta (Stripe checkout end to end on test data; not cut over).</li>
+        <li>Lead two multimillion-dollar rebuilds in the Palisades. Coordinated 25 people across five construction phases with homeowners, designers, inspectors and trades.</li>
+        <li>Review scope changes with clients before approval. Caught three missing windows in a supplier order before procurement, avoiding a seven-week delay and $18,000 in costs.</li>
+        <li>Restarted a stalled rebuild by assigning decision owners and deadlines. Finished in April 2026.</li>
       </ul>
-    </div>
-  </section>
 
-  <section>
-    <h2>Technical education and training</h2>
-    <div class="role">
-      <h3>Apple <span class="when">&middot; 2008 &ndash; 2014</span> <span class="what">| Technical Educator and Team Lead</span></h3>
+      <h3><a href="https://alycesartstudio.com/">Alyce’s Art Studio</a> <span>Client projects since 2017</span></h3>
+      <p class="role">Web Platform and Operations</p>
       <ul>
-        <li>Taught thousands of workshops, from first-time users to professional certification training, adjusting depth and pace to each room.</li>
-        <li>Onboarded new hires as a mentor and served as team lead.</li>
-        <li>Apple Certified Support Professional.</li>
-        <li>Where the adoption-and-training habit started: the same approach carried into rolling out the Airtable system at Paramount+ and training brokerage staff on Flypost.</li>
+        <li>Rebuilt the studio’s Webflow site in Astro and launched it on Firebase. Families can compare schedules and book introductory classes in Santa Monica and Manhattan Beach.</li>
+        <li>Reorganized class and location pages using Google Search Console queries and monitored traffic in Google Analytics. Built an online store with inventory tracking and checkout for art kits.</li>
       </ul>
-    </div>
-  </section>
 
-  <section>
-    <h2>Skills</h2>
-    <div class="skillgroup">
-      <h3>Creative production</h3>
+      <h3><a href="https://github.com/benjaminmower/Flypost">Flypost</a> <span>Independent venture &nbsp;| &nbsp;2022–2026</span></h3>
+      <p class="role">Founder and Product Lead</p>
       <ul>
-        <li>On-set data and color workflow</li>
-        <li>Silverstack Lab</li>
-        <li>Premiere Pro</li>
-        <li>DaVinci Resolve</li>
-        <li>Frame.io</li>
-        <li>Canva</li>
-        <li>Adobe Creative Cloud</li>
-        <li>Figma</li>
+        <li>Built six AI agents for three real estate brokerages. Led discovery, rollout and staff training at Compass Los Angeles. Gave staff editing access and buyers read-only access to verified listings.</li>
+        <li>Generated 100+ event pages from one template and automated weekly reports on attendance and feedback. Tracked API costs and set usage limits across cloud and AI services.</li>
       </ul>
-    </div>
-    <div class="skillgroup">
-      <h3>Program and project management</h3>
-      <ul>
-        <li>Scope, schedule, and sequencing</li>
-        <li>Stakeholder coordination</li>
-        <li>Cross-functional leadership</li>
-        <li>Inspector coordination (LADBS)</li>
-        <li>Plan review before procurement</li>
-        <li>Subcontractor management</li>
-      </ul>
-    </div>
-    <div class="skillgroup">
-      <h3>Workflow design</h3>
-      <ul>
-        <li>Pipeline audits</li>
-        <li>Chain of custody</li>
-        <li>Change control</li>
-        <li>Risk registers</li>
-        <li>Executive reporting</li>
-        <li>Adoption and training</li>
-        <li>Airtable</li>
-      </ul>
-    </div>
-    <div class="skillgroup">
-      <h3>AI and build</h3>
-      <ul>
-        <li>AI agent design</li>
-        <li>Human-in-the-loop patterns</li>
-        <li>MCP and OpenAPI contracts</li>
-        <li>Claude Code and Codex</li>
-        <li>JavaScript and TypeScript</li>
-        <li>Python</li>
-        <li>Cloudflare Workers</li>
-        <li>GCP</li>
-        <li>Webflow</li>
-      </ul>
-    </div>
-  </section>
 
-  <section>
-    <h2>Education and certifications</h2>
-    <ul>
-      <li>University of Utah, Bachelor of Music, Jazz Composition, 2010</li>
-      <li>Apple Certified Support Professional</li>
-    </ul>
-  </section>
-</div>
-<script>
-  document.getElementById("printBtn").addEventListener("click", function () { window.print(); });
-</script>
+      <h3>Apple <span>2008–2014</span></h3>
+      <p class="role">Technical Educator and Team Lead</p>
+      <ul>
+        <li>Taught thousands of workshops, wrote training materials and mentored new hires.</li>
+      </ul>
+
+      <h2>Skills and tools</h2>
+      <p><strong>Creative operations</strong> · Project management, capacity planning, resource allocation, budgeting, vendor management, change control, creative reviews, asset management and workflow automation.</p>
+      <p><strong>Tools</strong> · Airtable, ClickUp, Asana, Monday.com, Google Workspace, Excel, Frame.io, Silverstack Lab, Adobe Creative Cloud, Premiere Pro, DaVinci Resolve, Webflow, Claude Code and Codex.</p>
+
+      <h2>Education and certification</h2>
+      <p><strong>University of Utah</strong> · Bachelor of Music, Jazz Composition, 2010</p>
+      <p>Apple Certified Support Professional</p>
+    </div>
+  </main>
 </body>
 </html>
